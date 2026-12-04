@@ -1,0 +1,18 @@
+{
+  "name": "website-design-meta",
+  "owner": {
+    "name": "Edward Ashdown",
+    "url": "https://github.com/edsmashd"
+  },
+  "metadata": {
+    "description": "Unified website design meta-skill with 18 modular tool, visual-language, and workflow sub-skills."
+  },
+  "plugins": [
+    {
+      "name": "website-design-meta",
+      "source": "./",
+      "description": "One master website-design skill plus 18 modular tool, style, and workflow sub-skills, explicit conflict log, quality bar, and full provenance ledger.",
+      "version": "1.0.0"
+    }
+  ]
+}

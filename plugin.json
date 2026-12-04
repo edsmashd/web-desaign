@@ -1,0 +1,16 @@
+{
+  "name": "website-design-meta",
+  "displayName": "Website Design Meta",
+  "version": "1.0.0",
+  "description": "Unified progressive-disclosure website design meta-skill synthesizing 10 upstream design skills into one anti-slop core plus 18 tool, style, and workflow modules.",
+  "author": {
+    "name": "Edward Ashdown",
+    "url": "https://github.com/edsmashd"
+  },
+  "repository": "https://github.com/edsmashd/website-design-meta",
+  "suggestedPrompts": [
+    "Design and build a production landing page from scratch with browser verification",
+    "Audit this frontend codebase across accessibility, layout, typography, colour, and motion",
+    "Extract a live brand's real tokens into a portable DESIGN.md and Tailwind v4 theme"
+  ]
+}
