@@ -1,6 +1,6 @@
 # Provenance Ledger
 
-Every kept rule, workflow step, default, numerical threshold, exception, and module in `website-design-meta` is traced below to its exact upstream bundle file(s), repository URL, and derivation status (`as-is`, `compressed`, or `synthesised`). Major discarded themes and upstream bundle omissions are recorded at the end.
+Every kept rule, workflow step, default, numerical threshold, exception, and module in `web-desaign` is traced below to its exact upstream bundle file(s), repository URL, and derivation status (`as-is`, `compressed`, or `synthesised`). Major discarded themes and upstream bundle omissions are recorded at the end.
 
 ## Upstream Repository Key
 

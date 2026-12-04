@@ -1,13 +1,13 @@
 {
-  "name": "website-design-meta",
-  "displayName": "Website Design Meta",
+  "name": "web-desaign",
+  "displayName": "Web Desaign",
   "version": "1.2.0",
   "description": "Unified progressive-disclosure website design meta-skill with deterministic site auditing, 18 tool/style/workflow modules, and cross-harness parity.",
   "author": {
     "name": "Edward Ashdown",
     "url": "https://github.com/edsmashd"
   },
-  "repository": "https://github.com/edsmashd/website-design-meta",
+  "repository": "https://github.com/edsmashd/web-desaign",
   "suggestedPrompts": [
     "Design and build a production landing page from scratch with browser verification",
     "Audit this frontend codebase across accessibility, layout, typography, colour, and motion",

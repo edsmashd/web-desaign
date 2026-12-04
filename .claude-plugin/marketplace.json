@@ -1,5 +1,5 @@
 {
-  "name": "website-design-meta",
+  "name": "web-desaign",
   "owner": {
     "name": "Edward Ashdown",
     "url": "https://github.com/edsmashd"
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "website-design-meta",
+      "name": "web-desaign",
       "source": "./",
       "description": "One master website-design skill plus deterministic site linter, 18 modular sub-skills, explicit conflict log, quality bar, and provenance ledger.",
       "version": "1.2.0"

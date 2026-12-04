@@ -3,7 +3,7 @@
 
 Zero external dependencies (Python 3 stdlib only). Checks HTML, CSS, SCSS,
 JSX, TSX, Vue, Svelte, and Astro files against mechanically verifiable floor
-rules from website-design-meta before browser verification.
+rules from web-desaign before browser verification.
 """
 
 import argparse

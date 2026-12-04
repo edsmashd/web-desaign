@@ -1,12 +1,12 @@
 {
-  "name": "website-design-meta",
+  "name": "web-desaign",
   "version": "1.2.0",
   "description": "Unified progressive-disclosure website design meta-skill with deterministic floor linter, 18 tool/style/workflow modules, conflict log, and provenance ledger.",
   "author": {
     "name": "Edward Ashdown",
     "url": "https://github.com/edsmashd"
   },
-  "repository": "https://github.com/edsmashd/website-design-meta",
+  "repository": "https://github.com/edsmashd/web-desaign",
   "license": "MIT",
   "keywords": [
     "website design",

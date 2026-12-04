@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit tests and known-bad failure proofs for website-design-meta."""
+"""Unit tests and known-bad failure proofs for web-desaign."""
 
 import json
 import re

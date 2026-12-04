@@ -1,5 +1,5 @@
 ---
-name: website-design
+name: web-desaign
 description: Design, build, audit, and refine production websites, dashboards, and design systems that avoid AI-slop defaults. Covers tokens, accessibility, motion, URL cloning, scroll landings, HTML slides, and editorial diagrams.
 license: MIT
 metadata:
@@ -7,7 +7,7 @@ metadata:
   version: "1.2.0"
 ---
 
-# Website Design
+# Web Desaign
 
 Build websites that read as authored for one specific subject, never assembled from a default template. Hold a hard engineering and accessibility floor, enforce mechanical rules with `scripts/audit_site.py`, commit to one clear art direction, and verify rendered output in a real browser before shipping.
 

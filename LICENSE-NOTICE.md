@@ -1,6 +1,6 @@
 # Upstream Attribution & Licence Notices
 
-This repository (`website-design-meta`) is an original, independently written synthesis and modular meta-skill authored under the **MIT License** (`LICENSE`, Copyright (c) 2026 Edward Ashdown). No upstream source files, scripts, binaries, or verbatim passages are redistributed wholesale here. All distilled design principles, workflows, and technical conventions cite and credit the ten upstream open-source design skill repositories below.
+This repository (`web-desaign`) is an original, independently written synthesis and modular meta-skill authored under the **MIT License** (`LICENSE`, Copyright (c) 2026 Edward Ashdown). No upstream source files, scripts, binaries, or verbatim passages are redistributed wholesale here. All distilled design principles, workflows, and technical conventions cite and credit the ten upstream open-source design skill repositories below.
 
 Each upstream project remains governed by its own licence. If you install or copy files directly from any upstream repository, follow that repository's licence and notices.
 

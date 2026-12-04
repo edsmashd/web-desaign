@@ -1,5 +1,5 @@
 # Copy this folder to profiles/<brand-slug>/brand.yaml to isolate brand-specific
-# tokens, typography, and voice rules from core website-design-meta logic.
+# tokens, typography, and voice rules from core web-desaign logic.
 brand:
   slug: example-brand
   name: Example Brand

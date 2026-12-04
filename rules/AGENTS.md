@@ -1,4 +1,4 @@
-# Website Design Meta: Core Routing & Floor Invariants
+# Web Desaign: Core Routing & Floor Invariants
 
 When designing, building, auditing, restyling, or cloning any website or web interface, load `SKILL.md` first and pull only the matching specialist modules from `modules/` per `references/routing.md`.
 

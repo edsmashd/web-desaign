@@ -1,5 +1,5 @@
 {
-  "description": "Portable floor-lint hook for website-design-meta. Runs scripts/audit_site.py on modified frontend files when enabled in Claude Code or compatible plugin harnesses.",
+  "description": "Portable floor-lint hook for web-desaign. Runs scripts/audit_site.py on modified frontend files when enabled in Claude Code or compatible plugin harnesses.",
   "hooks": {
     "PostToolUse": [
       {

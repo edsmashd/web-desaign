@@ -1,6 +1,6 @@
 # Build Notes (Reviewer Summary)
 
-These notes document the editorial and architectural decisions behind `website-design-meta`, written for human review.
+These notes document the editorial and architectural decisions behind `web-desaign`, written for human review.
 
 ## 1. Spine of the Main Skill (`SKILL.md`)
 

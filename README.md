@@ -1,4 +1,4 @@
-# Website Design Meta (`website-design-meta`)
+# Web Desaign (`web-desaign`)
 
 A single, cohesive **meta-skill** for AI coding agents (**Antigravity**, **Claude Code**, **Cursor**, **Codex**, **Gemini CLI**, **OpenCode**) that distills, deduplicates, and reconciles ten leading open-source website-design skill repositories into one progressive-disclosure system.
 
@@ -25,7 +25,7 @@ flowchart TD
 ### Repository Layout
 
 ```text
-website-design-meta/
+web-desaign/
 ├── SKILL.md                      # Main skill (<= 130 lines, <= 250 char router description)
 ├── LICENSE                       # MIT License
 ├── LICENSE-NOTICE.md             # Full upstream authors, commits, licences & notices
@@ -109,20 +109,20 @@ python -m unittest discover -s tests -v
 ### Standard Agent Skills (`npx skills` / Codex / Cursor / Gemini CLI / OpenCode)
 
 ```bash
-npx skills add edsmashd/website-design-meta
+npx skills add edsmashd/web-desaign
 ```
 
 Or clone directly into your agent's global skills folder:
 
 ```bash
 # Universal / OpenAgents
-git clone https://github.com/edsmashd/website-design-meta.git ~/.agents/skills/website-design-meta
+git clone https://github.com/edsmashd/web-desaign.git ~/.agents/skills/web-desaign
 
 # Claude Code
-git clone https://github.com/edsmashd/website-design-meta.git ~/.claude/skills/website-design-meta
+git clone https://github.com/edsmashd/web-desaign.git ~/.claude/skills/web-desaign
 
 # Antigravity (skill folder)
-git clone https://github.com/edsmashd/website-design-meta.git ~/.gemini/config/skills/website-design-meta
+git clone https://github.com/edsmashd/web-desaign.git ~/.gemini/config/skills/web-desaign
 ```
 
 ### Dual-Platform Plugin Mode (Claude Code / Antigravity)
