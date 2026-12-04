@@ -1,11 +1,6 @@
 ---
 name: playful-and-expressive
-description: >
-  Design bold, tactile, expressive, community, gaming, and campaign websites
-  with saturated/drenched colour postures, expressive typography, inline image
-  headlines, neubrutalist or soft tactile depth, and governed spring motion
-  without sacrificing readability or accessibility. Load for playful or bold
-  consumer briefs.
+description: Bold, tactile consumer, community, gaming, and campaign websites with saturated/drenched palettes, inline image headlines, tactile or neubrutalist depth, and governed CTA springs. Load for playful briefs.
 ---
 
 # Playful & Expressive
@@ -25,12 +20,12 @@ description: >
 - **Contrast stays non-negotiable**: Bright pastel fills (`yellow`, `peach`, `mint`, `pink`) pair with **deep dark ink (`>= 4.5:1` / `APCA Lc 75`)**, NEVER white text on light pastel chips.
 
 ### Expressive Typography & Inline Image Headlines
-- Choose display faces with physical weight and silhouette — never comic clichés (`Comic Sans`):
+- Choose display faces with physical weight and silhouette; never comic clichés (`Comic Sans`):
   - *Tactile / Rounded*: `Chillax`, `Gabarito`, `Bricolage Grotesque`, `Fredoka` + `Manrope` / `Figtree`
   - *Poster / Heavy*: `Big Shoulders Display`, `Bowlby One SC`, `Ultra`, `Anybody`, `Archivo Black`, `Syne` + `Archivo` / `Chivo` / `Golos Text`
   - *Arcade / Retro*: `Silkscreen` / `Bungee` / `Tektur` + `Chivo` / `Space Mono`
 - **Inline Image Typography** (signature expressive hero move): Embed small rounded contextual photographs or product thumbnails inline at cap-height between headline words on desktop; stack images cleanly below or beside the headline on narrow mobile viewports (`< 768px`) so line wrapping never breaks.
-- Keep body prose strictly readable (`>= 16px`, `1.5–1.65` line-height, clean sans body face, `<= 65ch` measure) — spend expressiveness on display headlines and framing, never on unreadable body text.
+- Keep body prose strictly readable (`>= 16px`, `1.5–1.65` line-height, clean sans body face, `<= 65ch` measure); spend expressiveness on display headlines and framing, never on unreadable body text.
 
 ### Tactile Surfaces & Geometry
 Choose **one** coherent tactile system per site (never mix all three):
@@ -47,7 +42,7 @@ Choose **one** coherent tactile system per site (never mix all three):
   - Honor `prefers-reduced-motion` strictly (collapse bounce/tilt/parallax to clean opacity or colour feedback).
 
 ### Gaming & Interactive Product Notes
-- Lead with full-bleed real key art or gameplay/environment visuals, clear title + genre framing, real store/platform brand SVGs (Steam, PlayStation, Xbox, Nintendo, Epic — never drawn approximations), and explicit media slots for trailers/screenshots. Never clutter a game site with fake SaaS dashboard widgets.
+- Lead with full-bleed real key art or gameplay/environment visuals, clear title + genre framing, real store/platform brand SVGs (Steam, PlayStation, Xbox, Nintendo, Epic; never drawn approximations), and explicit media slots for trailers/screenshots. Never clutter a game site with fake SaaS dashboard widgets.
 
 ## Curated Expressive Material Recipes
 - **Overprint / Carnival**: Warm cream (`L 91.5–92%`), bold heavy display (`Anybody` / `Big Shoulders Display`), high-contrast teal+orange or yellow+vermilion pairings, `0–2px` corners, crisp offset press physics.

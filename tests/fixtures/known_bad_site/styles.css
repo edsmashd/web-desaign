@@ -1,0 +1,30 @@
+:root {
+  --font-display: "Inter", sans-serif;
+}
+
+html, body {
+  overflow-x: hidden;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.card {
+  border-left: 4px solid #6366f1;
+  margin-top: -clamp(1rem, 2vw, 2rem);
+  transition: all 0.3s ease;
+}
+
+.panel {
+  transition: width 200ms ease, height 200ms ease;
+  animation: pulse 2s infinite;
+}
+
+.panel:hover {
+  outline: none;
+  background-clip: text;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.7; }
+  100% { opacity: 1; }
+}

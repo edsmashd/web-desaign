@@ -1,10 +1,6 @@
 ---
 name: modern-minimal-saas
-description: >
-  Design crisp, high-trust SaaS marketing sites, developer/API products, B2B
-  dashboards, and operational app shells: neutral-first OKLCH ramps, clean
-  grotesk typography, subtle layered elevation, concentric radii, B2B section
-  variety, and zero glass/blur clutter. Load for software and product UI.
+description: Crisp SaaS marketing sites, developer/API products, B2B dashboards, and dense app shells using neutral OKLCH ramps, grotesk typography, concentric radii, and subtle elevation. Load for software and product UI.
 ---
 
 # Modern Minimal & SaaS
@@ -25,7 +21,7 @@ description: >
 - **Status hues** (`danger`, `warning`, `success`, `info`) stay `>= 15°` OKLCH away from the brand accent and ship with 4 roles (`subtle`, `border`, `solid`, `text`).
 
 ### Typography
-- Pair clean, crisp neo-grotesk or geometric sans faces — never generic `Inter`/`Poppins` on greenfield marketing heroes, and never editorial serifs inside dense data tables:
+- Pair clean, crisp neo-grotesk or geometric sans faces; never generic `Inter`/`Poppins` on greenfield marketing heroes, and never editorial serifs inside dense data tables:
   - *Marketing + Product*: `Geist` + `Geist Mono`, `Instrument Sans` + `JetBrains Mono`, `Host Grotesk` + `Atkinson Hyperlegible Mono`, `General Sans` + `Geist Mono`, `Schibsted Grotesk` + `DM Mono`, `Red Hat Display` + `Red Hat Text`, `Switzer` + `Geist Mono`.
   - *Existing / Dense Utility Apps*: Preserve existing fonts, or pair `system-ui` with `font-variant-numeric: tabular-nums`.
 - **Scale & hierarchy**: Marketing uses fluid display steps (`clamp(2.25rem, 4vw + 0.5rem, 3.75rem)` down to `1rem` body). Product/app UI uses a tight fixed `1.2` scale (`0.75rem` caption to `2.074rem` page title) with weight contrast (`400` body, `500` labels, `600` headings) over oversized display jumps.

@@ -1,10 +1,6 @@
 ---
 name: scroll-world
-description: >
-  Build a pre-rendered AI-video scroll-scrubbed 3D diorama or architectural
-  fly-through landing page with frame-identical video seams, native 9:16 mobile
-  chains, Blob-URL seekability, cubic dwell pacing, and reduced-motion static
-  fallbacks. Load only for cinematic scroll-scrubbed video landings.
+description: Build pre-rendered AI-video scroll-scrubbed 3D diorama or architectural fly-through landings with frame-identical seams, native 9:16 mobile chains, Blob seekability, and reduced-motion fallbacks. Load only for scroll video landings.
 ---
 
 # Scroll-World Cinematic Landing Pages
@@ -31,9 +27,9 @@ Lock 7 parameters before generating a single frame:
    - *Neon Night* (nocturnal miniature, warm interior glow, reflective ground)
    - *Photoreal Architectural* (full-bleed golden-hour wide-angle interior/exterior photography; no floating island, no knockout, dark bg, never pass `--image` reference or rooms clone)
 4. **Camera architecture**:
-   - **Architecture A — Continuous Walkthrough** (default for photoreal/grounded scenes): `N` forward legs, zero connectors. Leg `0` starts from scene-0 still; leg `i` starts from leg `i-1`'s **actual extracted last frame** with **NO `--end-image`**. Include the **Motion-Handoff Contract** in every leg prompt: begin *"Continue the same slow, steady forward glide"* and end *"In the final second, settle back into a slow, steady forward glide toward [next destination]"*. Mid-leg expressive moves (half-orbit, crane-up, low lateral track, push-in + ease back, rise-and-swoop) stay smooth inside a single render. Eyeball every leg's last frame before chaining the next.
-   - **Locked Isometric Glide** (calmest, cheapest re-rolls): Arch A + *"keeps exactly the same high isometric angle throughout — no rotation, no orbit, no tilt"*.
-   - **Architecture B — Fly Through the World** (default for floating dioramas): `N` dive-in clips (`8–10s`) + `N-1` aerial pull-out connectors (`5s`) = `2N-1` clips.
+   - **Architecture A; Continuous Walkthrough** (default for photoreal/grounded scenes): `N` forward legs, zero connectors. Leg `0` starts from scene-0 still; leg `i` starts from leg `i-1`'s **actual extracted last frame** with **NO `--end-image`**. Include the **Motion-Handoff Contract** in every leg prompt: begin *"Continue the same slow, steady forward glide"* and end *"In the final second, settle back into a slow, steady forward glide toward [next destination]"*. Mid-leg expressive moves (half-orbit, crane-up, low lateral track, push-in + ease back, rise-and-swoop) stay smooth inside a single render. Eyeball every leg's last frame before chaining the next.
+   - **Locked Isometric Glide** (calmest, cheapest re-rolls): Arch A + *"keeps exactly the same high isometric angle throughout; no rotation, no orbit, no tilt"*.
+   - **Architecture B; Fly Through the World** (default for floating dioramas): `N` dive-in clips (`8–10s`) + `N-1` aerial pull-out connectors (`5s`) = `2N-1` clips.
 5. **Journey (`5–7` ordered scenes)**: Value-chain progression ending on hero product + CTA. Per-section copy caps: `eyebrow` 2–4 words, `title` 3–6 words, `body` 1 plain-spoken sentence, `tags` 0–3 proof chips.
 6. **Native mobile version (`~2×` cost)**: Ask explicitly. **"Yes" = full native 9:16 portrait chain** (1080×1920 portrait canvases -> 9:16 dives + 9:16 connectors frame-locked to 9:16 frames -> `scale=720:-2 -g 4 -crf 23` `-m.mp4` + `stillMobile` WebP posters). Never silently ship centre-cropped 16:9 as a mobile build without user sign-off.
 7. **Backend & budget confirmation**: State exact estimated cost before running.
@@ -59,10 +55,10 @@ Lock 7 parameters before generating a single frame:
 - **Pacing & UI Chrome**:
   - Use cubic dwell remapping (`lingerEase`, `linger <= 0.6`) preserving `f(0)=0` and `f(1)=1` so seams stay exact while motion lingers mid-scene as copy peaks.
   - Pair short crossfades (`0.08–0.12 vh`) across seams to mask minor end-frame prop shimmer.
-  - Override default chrome tokens (`--sw-bg`, `--sw-ink`, `--sw-accent`, brand display/body fonts — never ship uncustomized system fonts or lavender defaults); add high-contrast scrim behind left/bottom copy (`>= 4.5:1`), disable decorative particles on mobile, ignore height-only URL-bar `resize` events on `pointer: coarse`, and prime iOS Safari via muted `play()->pause()` on first touch while keeping the WebP poster visible until `seeked`.
+  - Override default chrome tokens (`--sw-bg`, `--sw-ink`, `--sw-accent`, brand display/body fonts; never ship uncustomized system fonts or lavender defaults); add high-contrast scrim behind left/bottom copy (`>= 4.5:1`), disable decorative particles on mobile, ignore height-only URL-bar `resize` events on `pointer: coarse`, and prime iOS Safari via muted `play()->pause()` on first touch while keeping the WebP poster visible until `seeked`.
 - **Mandatory `prefers-reduced-motion` fallback**: Load **zero video** and **zero particles**; cross-dissolve high-resolution WebP scene stills cleanly.
 
 ## Headless Browser Seam QA
-1. Capture frames immediately before and after every seam — **judge by visual composition, not raw PSNR** (clean 1080p seams can read `18–25 dB` from fine grain shimmer).
+1. Capture frames immediately before and after every seam; **judge by visual composition, not raw PSNR** (clean 1080p seams can read `18–25 dB` from fine grain shimmer).
 2. Assert `video.seekable.end(0) > 0`, `currentTime` tracks scroll smoothly, and zero console errors.
 3. On mobile builds, test fast-flick scrolling under `4–6×` CPU throttling, verify portrait dimensions (`videoWidth < videoHeight`) + matching `stillMobile`, verify URL-bar collapse causes zero scroll jump, and verify `prefers-reduced-motion` skips all video requests.

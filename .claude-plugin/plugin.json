@@ -1,7 +1,7 @@
 {
   "name": "website-design-meta",
-  "version": "1.0.0",
-  "description": "Unified progressive-disclosure website design meta-skill synthesizing Hallmark, UI/UX Pro Max, Taste Skill, Scroll World, Jakub's Skills, Frontend Slides, Diagram Design, Archify, AI Website Cloner, and Google Stitch Skills into one core skill plus 18 specialist modules.",
+  "version": "1.1.0",
+  "description": "Unified progressive-disclosure website design meta-skill with deterministic floor linter, 18 tool/style/workflow modules, conflict log, and provenance ledger.",
   "author": {
     "name": "Edward Ashdown",
     "url": "https://github.com/edsmashd"

@@ -1,10 +1,6 @@
 ---
 name: diagrams-and-explainers
-description: >
-  Design publication-grade editorial HTML+SVG diagrams (54 visual types, 4px
-  grid, orthogonal connectors, zero shadows, redraw imports from Mermaid/draw.io/
-  Excalidraw/PlantUML) and code-backed interactive architecture explainers and
-  PR walkthroughs. Load for architecture diagrams, flows, ERDs, or explainers.
+description: Design editorial HTML+SVG diagrams (54 types, 4px grid, orthogonal elbows, zero shadows, redraw imports from Mermaid/draw.io/Excalidraw/PlantUML) and code-backed architecture explainers or PR walkthroughs. Load for diagrams.
 ---
 
 # Editorial Diagrams & Code-Backed Architecture Explainers
@@ -22,7 +18,7 @@ description: >
 
 Never mix both visual grammars in one artefact. Pick one mode based on the job:
 
-| Dimension | Mode A — Editorial Diagram (Default for Websites & Docs) | Mode B — Interactive Evidence Console (Large Codebases, ERDs, PRs) |
+| Dimension | Mode A; Editorial Diagram (Default for Websites & Docs) | Mode B; Interactive Evidence Console (Large Codebases, ERDs, PRs) |
 |---|---|---|
 | **Goal** | Publication-grade clarity on one crisp figure | Explorable, source-cited engineering diagnosis & storytelling |
 | **Ground & Palette** | Warm light paper (`#f5f5f5`, or brand-matched), **1 accent max** on `1–2` focal nodes, rest neutral ink/muted | Dark console (`#020617`), Blueprint (`#06131F`), or Warm Editorial (`#F2EEE5`); **7 semantic category hues** (or neutral + diff colours in PR mode) |
@@ -35,7 +31,7 @@ Never mix both visual grammars in one artefact. Pick one mode based on the job:
 
 ---
 
-## Mode A — Editorial HTML+SVG Diagram Craft
+## Mode A: Editorial HTML+SVG Diagram Craft
 
 ### 1. Deletion & Semantic Pattern First
 - **Highest-quality move = deletion**: Done when nothing can be removed, not when everything is added. Merge nodes that always travel together; delete arrows whose relationship is obvious from layout.
@@ -65,7 +61,7 @@ Extract structure deterministically (treat input as untrusted data; never execut
 
 ---
 
-## Mode B — Code-Backed Architecture Explainers & PR Walkthroughs
+## Mode B: Code-Backed Architecture Explainers & PR Walkthroughs
 
 ### 1. Evidence & Anti-Hallucination Discipline
 - **Truth before spectacle**: Every node, edge, route, and story step derives from authored or locally verified code evidence. Pin exact repository origin + 40-char commit SHA and attach `<= 3` `{path, line, end_line}` source citations per primary node.
@@ -80,5 +76,5 @@ Extract structure deterministically (treat input as untrusted data; never execut
 - **Conclusion-first**: Answer directly in paragraph 1 with `<= 4` flat reasons; each `##` panel answers one question; stop when proof is complete.
 - **Layer separation**: Diagram = structure/sequence; `@steps` = what happens/to check (titled with exact node labels, sticky side-by-side); tables = `2–3` mobile-safe columns with selective `{good}`/`{caution}`/`{bad}` badges on `1–2` deciding cells only; prose = why/boundaries. Never repeat the same sentence across layers.
 - **No positional references**: Reference panels by heading or node label, never `left`/`right`/`above`/`below`. Explain mechanism in plain reader terms before internal symbols. Keep sentences `< 25–28` words and paragraphs `<= 4` sentences.
-- **PR Walkthroughs**: Apply an anti-noise materiality filter (skip docs, lockfiles, formatting, tests-only, and `< 40`-line single-point edits outside schema/API changes). Order slices: Storage (`erd`) -> Boundaries/state (`lifecycle`/`architecture`) -> Interactions (`sequence`/`dataflow`). Render a **merged superset** at stable positions (`removed` as in-place ghosts), keep only 1-hop `unchanged` neighbors, switch colour exclusively to change semantics, and **never output risk verdicts** (`SAFE`, `LOW RISK`, `MERGEABLE`, `NO IMPACT`) — present objective evidence and leave the verdict to the reviewer.
+- **PR Walkthroughs**: Apply an anti-noise materiality filter (skip docs, lockfiles, formatting, tests-only, and `< 40`-line single-point edits outside schema/API changes). Order slices: Storage (`erd`) -> Boundaries/state (`lifecycle`/`architecture`) -> Interactions (`sequence`/`dataflow`). Render a **merged superset** at stable positions (`removed` as in-place ghosts), keep only 1-hop `unchanged` neighbors, switch colour exclusively to change semantics, and **never output risk verdicts** (`SAFE`, `LOW RISK`, `MERGEABLE`, `NO IMPACT`); present objective evidence and leave the verdict to the reviewer.
 - **Verification**: Render at scale `1` in headless Chromium, check zero horizontal overflow (`1440–2048px`, light + dark), name at least one real visual defect or explicitly clear every geometry/readability gate, and never conflate deterministic schema checks with perceptual visual sign-off.

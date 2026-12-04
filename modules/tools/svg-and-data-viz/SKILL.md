@@ -76,7 +76,7 @@ Match chart geometry to data shape before styling:
 4. Never encode map status by colour alone; add icons, patterns, or labels.
 5. Normalize choropleths by rate or density (never raw population totals).
 6. Use perceptually uniform sequential or diverging ramps (no rainbow).
-7. Render popup text with safe text/DOM APIs (`setText`, `setDOMContent`) — never raw HTML string interpolation (XSS risk).
+7. Render popup text with safe text/DOM APIs (`setText`, `setDOMContent`); never raw HTML string interpolation (XSS risk).
 8. Cluster dense point markers or use vector tiles so interaction stays smooth.
 9. Skip fly-to camera flights and continuous animations under `prefers-reduced-motion: reduce`.
 10. Keep map controls `>= 44×44px` on touch devices and ensure focus rings clear `>= 3:1` against map tiles.

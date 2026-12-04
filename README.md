@@ -26,13 +26,17 @@ flowchart TD
 
 ```text
 website-design-meta/
-├── SKILL.md                      # Main skill (only file loaded by default)
+├── SKILL.md                      # Main skill (<= 130 lines, <= 250 char router description)
 ├── LICENSE                       # MIT License
 ├── LICENSE-NOTICE.md             # Full upstream authors, commits, licences & notices
 ├── BUILD-NOTES.md                # Architectural rationale, hardest conflicts & omissions
-├── plugin.json                   # Antigravity plugin manifest
+├── plugin.json                   # Antigravity plugin manifest (v1.1.0)
 ├── .claude-plugin/               # Claude Code plugin & local marketplace metadata
+├── hooks/hooks.json              # Portable PostToolUse floor-audit hook
+├── profiles/_template/brand.yaml # Isolated starter brand profile template
 ├── rules/AGENTS.md               # Always-on concise invariants (for plugin mode)
+├── scripts/audit_site.py         # Zero-dependency deterministic site floor & anti-slop linter
+├── tests/                        # Unit tests + known-bad and known-good site fixtures
 ├── references/
 │   ├── routing.md                # Load order & complete module routing matrix
 │   ├── quality-bar.md            # 13 BLOCK triggers, observable fail criteria & browser QA
@@ -42,6 +46,21 @@ website-design-meta/
     ├── tools/                    # 6 stack & tooling sub-skills
     ├── styles/                   # 5 visual language sub-skills
     └── workflows/                # 7 specialist workflow sub-skills
+```
+
+### Deterministic Floor Auditor (`scripts/audit_site.py`)
+
+Run mechanically verifiable website floor checks locally or in CI with zero external dependencies (Python 3 stdlib only):
+
+```bash
+# Audit a marketing site or frontend project (exits 1 on any ERROR)
+python scripts/audit_site.py ./src --mode marketing --strict
+
+# Audit an existing repo without flagging established display fonts
+python scripts/audit_site.py ./src --mode existing-repo --strict
+
+# Run the self-test suite (proves known-bad fixtures fail and known-good passes)
+python -m unittest discover -s tests -v
 ```
 
 ---
@@ -123,10 +142,10 @@ This meta-skill synthesizes ideas, craft principles, workflows, and engineering 
 | 09 | **AI Website Cloner** | JCodesMore | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | MIT |
 | 10 | **Google Stitch Skills** | Google LLC (`google-labs-code`) | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 |
 
-*Go star the original authors' repositories above — especially if you want their standalone scripts, asset libraries, CLI runtimes, or starter templates.*
+*Go star the original authors' repositories above; especially if you want their standalone scripts, asset libraries, CLI runtimes, or starter templates.*
 
 ---
 
 ## Licence
 
-This repository's original synthesis, documentation, and modular skill structure are released under the **MIT License** — see [`LICENSE`](LICENSE). All upstream repositories retain their respective licences and attributions as documented in [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).
+This repository's original synthesis, documentation, and modular skill structure are released under the **MIT License**: see [`LICENSE`](LICENSE). All upstream repositories retain their respective licences and attributions as documented in [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).

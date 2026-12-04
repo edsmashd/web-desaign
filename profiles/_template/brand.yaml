@@ -1,0 +1,32 @@
+# Copy this folder to profiles/<brand-slug>/brand.yaml to isolate brand-specific
+# tokens, typography, and voice rules from core website-design-meta logic.
+brand:
+  slug: example-brand
+  name: Example Brand
+  register: marketing # marketing | product | dense-ops
+  visitor_job: try # subscribe | book | visit | attend | buy | try | sign up | hire | join | listen
+  style_module: modern-minimal-saas # editorial-and-print | modern-minimal-saas | atmospheric-and-dark | playful-and-expressive | swiss-and-brutalist
+  colour_posture: restrained # restrained | committed | full-palette | drenched
+
+tokens:
+  paper: "oklch(0.975 0.006 240)"
+  surface: "oklch(0.99 0.004 240)"
+  ink: "oklch(0.18 0.012 240)"
+  muted: "oklch(0.46 0.012 240)"
+  accent: "oklch(0.54 0.16 250)"
+  accent_ink: "oklch(0.98 0.004 250)"
+  radius_scale: soft # sharp | soft | round | zero
+
+typography:
+  display: "Geist"
+  body: "Geist"
+  mono: "Geist Mono"
+  preserve_existing_fonts: false
+
+voice:
+  register_id: 2 # 1..12 from modules/workflows/copy-and-microcopy/SKILL.md
+  notes: "Direct, technical, proof-led. Zero hype adjectives or invented metrics."
+
+guardrails:
+  allow_dark_mode: true
+  allowed_contact_fields: [] # list explicitly supplied client fields only

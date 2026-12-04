@@ -1,10 +1,6 @@
 ---
 name: copy-and-microcopy
-description: >
-  Write sharp, human website copy and product microcopy without AI clichés:
-  fact-sheet grounding, 12 non-AI voice registers, first- and second-gen AI
-  tell budgets, UX error/empty/destructive copy formulas, and ICU/Intl i18n
-  discipline. Load when writing or auditing site copy and UI text.
+description: "Write sharp website copy and product microcopy without AI clichés using fact-sheet grounding, 12 voice registers, AI tell budgets, UX error/empty/destructive copy, and ICU/Intl i18n. Load when drafting or auditing UI text."
 ---
 
 # Website Copy, Voice & Product Microcopy
@@ -22,8 +18,8 @@ description: >
 Write copy **before** locking final section layouts.
 
 1. **Build a Fact Sheet first**: List only verified facts supplied by the brief or client source (what it is, who uses it, real numbers, real limitations, real geography). Never fabricate testimonials, uptime percentages, user counts, logo walls, or case studies; mark unbriefed facts as explicit placeholder slots.
-2. **Pick a real Voice Register (ban Register 0 — default AI marketing voice)**:
-   1. *Facts only* (specs, materials, dimensions, price — zero adjectives)
+2. **Pick a real Voice Register (ban Register 0; default AI marketing voice)**:
+   1. *Facts only* (specs, materials, dimensions, price; zero adjectives)
    2. *Technical and dry with proof* (exact mechanisms, latency, architecture)
    3. *Founder's letter* (direct first-person conviction, named tradeoff)
    4. *Self-aware and playful* (light wit grounded in real product specifics)
@@ -43,13 +39,13 @@ Write copy **before** locking final section layouts.
 - **AI buzzwords**: `delve`, `tapestry`, `realm`, `elevate`, `unlock`, `unleash`, `seamless`, `effortless`, `cutting-edge`, `next-generation`, `next-gen`, `revolutionize`, `supercharge`, `empower`, `bespoke`, `leverage`, `powerful`, `robust`, `world-class`, `best-in-class`, `industry-leading`, `mission-critical`, `future-proof`, `nestled`. *(Literal physical trade uses such as "bespoke tailoring" or "2,000 W motor" are exempt.)*
 - **Filler openers & stock CTAs**: `"Built for the modern team"`, `"In today's fast-paced landscape"`, `"Scroll to explore"`, `"Discover more below"`, `"quietly trusted by"`, paired generic secondary `"Learn more"` / `"Get started"` / `"Book a demo"`.
 - **Default-cast invented names**: Never coin `John Doe`, `Jane Doe`, `Sarah Chen/Chan`, `Priya`, `Okafor`, `Elara`, `Marcus`, `Acme`, `Nexus`, `SmartFlow`, `Fieldnote`, `Kestrel`, `Halcyon`, `Lumen`, or `Nimbus` as page brands or testimonials.
-- **Template punctuation**: Zero em-dash (`—`) crutches (use commas, colons, periods, or parentheses; en dashes `–` for numeric ranges only), zero decorative section eyebrows (`TRUSTED BY`, `01 / FEATURES`), zero middle-dot chains (`A · B · C`), zero arrows glued to button text (`Explore →`), zero `LABEL // 2026` cyber-stamp headers.
+- **Template punctuation**: Zero em-dash (U+2014) crutches (use commas, colons, periods, or parentheses; en dashes `–` for numeric ranges only), zero decorative section eyebrows (`TRUSTED BY`, `01 / FEATURES`), zero middle-dot chains (`A · B · C`), zero arrows glued to button text (`Explore →`), zero `LABEL // 2026` cyber-stamp headers.
 - **Unbriefed demo contact hygiene**: When building a demo without real client contact details, do not invent street numbers, postcodes, GPS coordinates, VAT/register numbers, phone numbers, or fake printed emails (keep forms honest: `data-endpoint=""` stating clearly *"Nothing was sent: this form is not connected yet"*). Never strip real contact details that a client actually supplied.
 
 ### Second-Gen Structural Tell Caps (Whole Page)
 - Two-fragment punchy headings (`"Built fast. Built right."`): max `1`.
 - Number-pair headings (`"Four tools, one workspace"`): max `0–1`.
-- Rebuttal / contrast frames (`"X, not Y"`, `"isn't X — it's Y"`, `"rather than"`, `"without the"`): max `2` combined across the entire page.
+- Rebuttal / contrast frames (`"X, not Y"`, `"isn't X; it's Y"`, `"rather than"`, `"without the"`): max `2` combined across the entire page.
 - Negation runs (`"No bloat. No lock-in. No compromises."`): max `1`.
 - Self-congratulatory virtue words (`honest`, `calm`, `quiet`, `actually`, `simply`): max `2`.
 - Footer sign-off slogans: `0`.
@@ -65,7 +61,7 @@ Read existing locale files (`locales/**/*.json`, `messages/*.json`, `*.po`) befo
   - Errors & destructive actions -> calm, plain, **zero playfulness** (never `"Oops!"`, `"Whoops!"`, `"Herding pixels"`, or exclamation marks).
   - Security & permanent data loss -> serious, explicit, concrete.
 - **Buttons, links & toggles**:
-  - Sentence case everywhere. Verb + object buttons (`Save draft`, `Export CSV` — never `OK!`, `Yes`, `No`, `Submit`).
+  - Sentence case everywhere. Verb + object buttons (`Save draft`, `Export CSV`; never `OK!`, `Yes`, `No`, `Submit`).
   - Links describe their destination (never `Click here` or ten identical `Learn more` links).
   - Settings toggles describe the **ON** state positively (`Email notifications`, never `Don't send emails` or `Disable notifications`).
   - Placeholders show a realistic format example (`name@company.com`), never instructions or replacements for `<label>`.

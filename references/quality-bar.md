@@ -82,11 +82,11 @@ Any score `< 3` requires a structural fix before shipping.
 
 When fixing defects, apply the cheapest structural fix first:
 
-1. **Delete** — remove the decorative card, redundant badge, excess animation, or noisy copy.
-2. **Use the platform** — replace custom JS/CSS hacks with native `<button>`, `<dialog>`, `inert`, `overscroll-behavior`, `:focus-visible`, `text-wrap`, or `Intl.*`.
-3. **Reuse what the project has** — map onto existing tokens and components instead of adding bespoke overrides.
-4. **Correct the value** — adjust OKLCH lightness (holding hue) for contrast, fix concentric radius, tighten duration/origin, or repair `minmax(0, 1fr)`.
-5. **Add** — introduce new markup, wrapper elements, or helper libraries only when steps 1–4 cannot solve the failure.
+1. **Delete**: remove the decorative card, redundant badge, excess animation, or noisy copy.
+2. **Use the platform**: replace custom JS/CSS hacks with native `<button>`, `<dialog>`, `inert`, `overscroll-behavior`, `:focus-visible`, `text-wrap`, or `Intl.*`.
+3. **Reuse what the project has**: map onto existing tokens and components instead of adding bespoke overrides.
+4. **Correct the value**: adjust OKLCH lightness (holding hue) for contrast, fix concentric radius, tighten duration/origin, or repair `minmax(0, 1fr)`.
+5. **Add**: introduce new markup, wrapper elements, or helper libraries only when steps 1–4 cannot solve the failure.
 
 ### When to Reload a Module vs. Start Over
 

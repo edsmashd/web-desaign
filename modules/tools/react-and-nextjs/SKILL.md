@@ -19,7 +19,7 @@ description: >
 
 - **Strict `Props` contract**: Every component and page declares an explicit `Readonly` `[Name]Props` interface or type alias (no `any`).
 - **Separation of concerns**: Keep UI components in `src/components/`, stateful logic/handlers in `src/hooks/`, and structured data/fixtures in `src/data/` rather than stuffing static arrays inline inside JSX.
-- **Zero hardcoded hex in `className`**: Route every colour through CSS variables or Tailwind theme tokens — even inside ternaries, template literals, and `cn(...)` calls.
+- **Zero hardcoded hex in `className`**: Route every colour through CSS variables or Tailwind theme tokens; even inside ternaries, template literals, and `cn(...)` calls.
 - **Navigation completeness**: Wire every internal link through Next.js `<Link>` or React Router `<Link>` (never leave dead `href="#"`). Always make the top-bar brand mark/title link to `/` so desktop users are never stranded when mobile bottom nav is hidden (`md:hidden`). Derive active states from `usePathname()` / `useLocation()`.
 - **Dark mode switching**: Always pair colour tokens with dark variants, and when using `next-themes`, pass `disableTransitionOnChange` (or inject temporary `transition: none !important` flushed across double `requestAnimationFrame`) to eliminate cross-theme colour lag.
 
@@ -34,10 +34,10 @@ description: >
 
 ## `motion/react` Craft Rules
 
-- **Bundle hygiene**: Wrap apps in `<LazyMotion features={domAnimation}>` (or `domMax` **only** when using `layoutId` or `drag` — both silently fail under `domAnimation`) and import `m` from `motion/react-m`. Never mix `LazyMotion` with direct `motion` imports.
+- **Bundle hygiene**: Wrap apps in `<LazyMotion features={domAnimation}>` (or `domMax` **only** when using `layoutId` or `drag`; both silently fail under `domAnimation`) and import `m` from `motion/react-m`. Never mix `LazyMotion` with direct `motion` imports.
 - **Zero-bounce springs**: Default physical springs to `{ type: "spring", duration: 0.3 | 0.4 | 0.45, bounce: 0 }` (share via `<MotionConfig>`). Never use springs for opacity or colour changes.
 - **First-render suppression**: Pass `<AnimatePresence initial={false}>` around state swaps, toggles, tabs, and icons so they do not animate on mount. Omit `initial={false}` only for deliberate page-load entrances.
-- **Contextual icon cross-fade**: Render inside an `inline-flex` wrapper with `<AnimatePresence initial={false} mode="popLayout">`, animating `scale: 0.25 -> 1`, `opacity: 0 -> 1`, `filter: blur(4px) -> blur(0px)` over `{ type: "spring", duration: 0.3, bounce: 0 }`. Drop scale and blur when `useReducedMotion()` is true. (If no other Motion exists in the project, do not install Motion just for icon swaps — stack both icons in `[grid-area:1/1]` with CSS transitions.)
+- **Contextual icon cross-fade**: Render inside an `inline-flex` wrapper with `<AnimatePresence initial={false} mode="popLayout">`, animating `scale: 0.25 -> 1`, `opacity: 0 -> 1`, `filter: blur(4px) -> blur(0px)` over `{ type: "spring", duration: 0.3, bounce: 0 }`. Drop scale and blur when `useReducedMotion()` is true. (If no other Motion exists in the project, do not install Motion just for icon swaps; stack both icons in `[grid-area:1/1]` with CSS transitions.)
 - **Shared `layoutId` discipline**: Keep `layoutId` unique per pair (scoped by item ID or tab-group ID); omit `initial`/`exit` on `layoutId` elements; place differing interpolated properties (`borderRadius`) inside `animate`, not CSS classes.
 - **Measured dynamic height**: Never animate `height: "auto"` on swapping children. Attach a `ResizeObserver` ref to an **inner wrapper** (using `offsetHeight` rather than `getBoundingClientRect`, which skews under ancestor scale), animate the outer container to the measured height, and provide an initial height so frame 1 does not snap from `0`.
 - **Snapping drag**: Clip outer track with `overflow: clip`, set `drag="x"`, `dragConstraints`, `dragElastic={0.05}`, `dragMomentum={false}`, commit threshold at half snap distance, and mark hidden revealed actions `inert`.

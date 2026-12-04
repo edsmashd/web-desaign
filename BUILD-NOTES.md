@@ -43,3 +43,11 @@ Per upstream `SOURCE.txt` manifests, the following upstream components were abse
 - `07-diagram-design`: repo-internal CI verification scripts (`scripts/lint-*.py`, `scripts/verify-*.py`) and hero GIFs.
 - `08-archify`: compiled diagram renderers, JSON schemas, viewer source, and vendor AST bundles (`typescript.cjs`, `deps.cjs`, `archify.zip`). Users who want the live Archify CLI runtime should clone `tt-a1i/archify`.
 - `09-ai-website-cloner`: pre-scaffolded Next.js starter source (`src/`, `package.json`, Docker). Users who want the pre-wired starter repo should clone `JCodesMore/ai-website-cloner-template`.
+
+## 5. v1.1.0 Consolidation Hardening
+
+Audited against `consolidate-skillz` strict rules and upgraded with:
+- **Zero-error progressive disclosure**: Tightened all 19 `SKILL.md` frontmatter `description` fields to `<= 280` chars (eliminating 11 always-on router bloat errors), added a top Reference Map with clickable links (eliminating 3 `ORPHAN_FILE` warnings), and removed prose em dashes so the skill obeys its own anti-em-dash rule (`--no-em-dash` clean).
+- **Deterministic code extraction (`scripts/audit_site.py`)**: Converted 15 mechanically verifiable floor rules (`transition: all`, layout animation, unguarded `outline: none`, `100vw`/`100vh`/`overflow-x: hidden`, `-clamp()`, hardcoded Tailwind hex utilities, AI slop gradients, decorative side stripes, emoji icons, fake names/AI buzzwords, template punctuation, a11y basics, missing `prefers-reduced-motion`, convergence display fonts, missing `:focus-visible`) into a zero-dependency Python CLI wired into `SKILL.md` Step 7, `hooks/hooks.json`, and GitHub Actions CI.
+- **Known-bad failure proof (`tests/`)**: Added `tests/fixtures/known_bad_site/` (tripping all 15 checks), `tests/fixtures/known_good_site/` (0 errors, 0 warnings), and `tests/test_audit_site.py` verifying linter accuracy, `--mode existing-repo`, `--hook-stdin`, and manifest version parity (`1.1.0`).
+- **Profile isolation (`profiles/_template/brand.yaml`)**: Separated brand overrides cleanly from core logic for portable reuse.
