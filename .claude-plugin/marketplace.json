@@ -12,7 +12,7 @@
       "name": "website-design-meta",
       "source": "./",
       "description": "One master website-design skill plus deterministic site linter, 18 modular sub-skills, explicit conflict log, quality bar, and provenance ledger.",
-      "version": "1.1.0"
+      "version": "1.2.0"
     }
   ]
 }

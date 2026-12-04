@@ -1,6 +1,6 @@
 {
   "name": "website-design-meta",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Unified progressive-disclosure website design meta-skill with deterministic floor linter, 18 tool/style/workflow modules, conflict log, and provenance ledger.",
   "author": {
     "name": "Edward Ashdown",

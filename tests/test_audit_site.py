@@ -116,5 +116,35 @@ class MetaSkillPackageIntegrityTests(unittest.TestCase):
         self.assertEqual(len(set(versions)), 1, f"Manifest version drift: {versions}")
 
 
+class BrowserAuditKnownBadProofTests(unittest.TestCase):
+    def test_browser_audit_catches_known_bad_and_passes_known_good(self) -> None:
+        browser_script = ROOT / "scripts" / "browser_audit.mjs"
+        self.assertTrue(browser_script.is_file())
+        proc_good = subprocess.run(
+            ["node", str(browser_script), "--dir", str(GOOD_DIR), "--format", "json", "--strict"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if proc_good.returncode == 2 and "No Chrome, Chromium, or Edge" in proc_good.stderr:
+            self.skipTest("No headless Chromium binary available in this environment")
+        self.assertEqual(proc_good.returncode, 0, f"Known-good browser audit failed: {proc_good.stdout} {proc_good.stderr}")
+        good_data = json.loads(proc_good.stdout)
+        self.assertTrue(good_data["passed"])
+        self.assertEqual(good_data["summary"]["error_count"], 0)
+
+        proc_bad = subprocess.run(
+            ["node", str(browser_script), "--dir", str(BAD_DIR), "--format", "json", "--strict"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(proc_bad.returncode, 1, f"Known-bad browser audit unexpectedly passed: {proc_bad.stdout}")
+        bad_data = json.loads(proc_bad.stdout)
+        codes = {f["code"] for f in bad_data["findings"]}
+        self.assertIn("BROKEN_IMAGE", codes)
+        self.assertIn("MOBILE_TAP_TARGET", codes)
+
+
 if __name__ == "__main__":
     unittest.main()

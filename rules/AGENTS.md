@@ -6,7 +6,7 @@ When designing, building, auditing, restyling, or cloning any website or web int
 - **Ground truth first**: Respect existing repo tokens, frameworks, and fonts unless asked to restyle. Extract real brand palettes/fonts live (`memory hex = fail`). Never fabricate metrics, testimonials, logo walls, or fake form confirmations.
 - **Tokens & contrast**: Route all colours and fonts through `:root` / `@theme` tokens (OKLCH ramps, `>= 15°` status separation). Verify composited WCAG AA (`>= 4.5:1` body, `>= 3:1` large/UI/focus rings) and APCA contrast. Ban unmotivated AI purple/blue/pink gradients, neon glows, card-in-card nesting, emoji icons, and 3-equal icon-card clichés.
 - **Responsive & accessible**: Fluid `320px` reflow & `200%` zoom (`overflow-x: clip`, `minmax(0,1fr)`, `min-width: 0`, `100dvh`), native `<button>`/`<a href>`/`<dialog>`, instant `:focus-visible` (`>= 3:1`), `24×24px` web / `44×44px` mobile hit targets, `>= 16px` mobile inputs.
-- **Deterministic lint & browser proof**: Run `python scripts/audit_site.py <target> --strict` (exit code `0`) and verify rendered screenshots, keyboard Tab order, and console output in a real browser across mobile, tablet, and desktop before sign-off (`references/quality-bar.md`).
+- **Deterministic lint & browser proof**: Run `python scripts/audit_site.py <target> --strict` and `node scripts/browser_audit.mjs --dir <dir> --strict` (exit code `0`) and inspect real Chromium screenshots, keyboard Tab order, and console output across mobile, tablet, and desktop before sign-off (`references/quality-bar.md`).
 
 ## Module Palette (Load On Demand)
 - **Tools (`modules/tools/`)**: `tailwind-css`, `shadcn-ui`, `react-and-nextjs`, `google-stitch`, `web-frameworks`, `svg-and-data-viz`

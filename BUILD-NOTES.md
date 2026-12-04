@@ -51,3 +51,8 @@ Audited against `consolidate-skillz` strict rules and upgraded with:
 - **Deterministic code extraction (`scripts/audit_site.py`)**: Converted 15 mechanically verifiable floor rules (`transition: all`, layout animation, unguarded `outline: none`, `100vw`/`100vh`/`overflow-x: hidden`, `-clamp()`, hardcoded Tailwind hex utilities, AI slop gradients, decorative side stripes, emoji icons, fake names/AI buzzwords, template punctuation, a11y basics, missing `prefers-reduced-motion`, convergence display fonts, missing `:focus-visible`) into a zero-dependency Python CLI wired into `SKILL.md` Step 7, `hooks/hooks.json`, and GitHub Actions CI.
 - **Known-bad failure proof (`tests/`)**: Added `tests/fixtures/known_bad_site/` (tripping all 15 checks), `tests/fixtures/known_good_site/` (0 errors, 0 warnings), and `tests/test_audit_site.py` verifying linter accuracy, `--mode existing-repo`, `--hook-stdin`, and manifest version parity (`1.1.0`).
 - **Profile isolation (`profiles/_template/brand.yaml`)**: Separated brand overrides cleanly from core logic for portable reuse.
+
+## 6. v1.2.0 Headless Chromium Multi-Viewport Auditor
+
+- Added zero-dependency `scripts/browser_audit.mjs` (Node 22+ native CDP + built-in `127.0.0.1` HTTP server, auto-detects Chrome/Chromium/Edge across OSes) verifying rendered `390×844`, `768×1024`, `1280×800`, `1440×900`, and `1920×1080` viewports for horizontal overflow, broken images, `< 44×44px` mobile tap targets, hero above-the-fold framing, console/runtime errors, and optional PNG screenshot capture.
+- Added live known-bad and known-good headless Chromium assertions to `tests/test_audit_site.py` and `.github/workflows/test.yml`.

@@ -1,7 +1,7 @@
 {
   "name": "website-design-meta",
   "displayName": "Website Design Meta",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Unified progressive-disclosure website design meta-skill with deterministic site auditing, 18 tool/style/workflow modules, and cross-harness parity.",
   "author": {
     "name": "Edward Ashdown",

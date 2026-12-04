@@ -17,8 +17,33 @@ html, body {
   scroll-padding-block-start: 4.5rem;
 }
 
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding: 0.75rem 1.5rem;
+}
+
+.site-header a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 0.75rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 .hero {
-  min-height: 80dvh;
+  min-height: 55dvh;
   max-width: 82rem;
   margin-inline: auto;
   padding-inline: 1.5rem;

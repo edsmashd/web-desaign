@@ -30,12 +30,14 @@ website-design-meta/
 ├── LICENSE                       # MIT License
 ├── LICENSE-NOTICE.md             # Full upstream authors, commits, licences & notices
 ├── BUILD-NOTES.md                # Architectural rationale, hardest conflicts & omissions
-├── plugin.json                   # Antigravity plugin manifest (v1.1.0)
+├── plugin.json                   # Antigravity plugin manifest (v1.2.0)
 ├── .claude-plugin/               # Claude Code plugin & local marketplace metadata
 ├── hooks/hooks.json              # Portable PostToolUse floor-audit hook
 ├── profiles/_template/brand.yaml # Isolated starter brand profile template
 ├── rules/AGENTS.md               # Always-on concise invariants (for plugin mode)
-├── scripts/audit_site.py         # Zero-dependency deterministic site floor & anti-slop linter
+├── scripts/
+│   ├── audit_site.py             # Zero-dependency static floor & anti-slop linter
+│   └── browser_audit.mjs         # Zero-dependency headless Chromium CDP viewport auditor
 ├── tests/                        # Unit tests + known-bad and known-good site fixtures
 ├── references/
 │   ├── routing.md                # Load order & complete module routing matrix
@@ -58,6 +60,9 @@ python scripts/audit_site.py ./src --mode marketing --strict
 
 # Audit an existing repo without flagging established display fonts
 python scripts/audit_site.py ./src --mode existing-repo --strict
+
+# Audit rendered viewports (390, 768, 1280, 1440, 1920) in headless Chrome/Edge via native CDP
+node scripts/browser_audit.mjs --dir ./dist --screenshots .audit-shots --strict
 
 # Run the self-test suite (proves known-bad fixtures fail and known-good passes)
 python -m unittest discover -s tests -v

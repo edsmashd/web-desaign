@@ -4,7 +4,7 @@ description: Design, build, audit, and refine production websites, dashboards, a
 license: MIT
 metadata:
   author: edsmashd
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Website Design
@@ -40,11 +40,12 @@ Match process weight to blast radius. Never impose greenfield ceremony on a targ
 4. **Lock art direction and tokens.** Load one visual language from `modules/styles/`, choose one colour posture (`restrained`, `committed`, `full-palette`, `drenched`), one typography pairing, and one first-screen signature. Write all colours, fonts, spacing, and radii into `:root` or Tailwind v4 `@theme` before styling components. On ambiguous greenfield briefs, show 3 live real-content directions (restrained, bold, wildcard) with zero internal labels on the canvas.
 5. **Break template convergence.** Vary section compositions (`Split`, `Showcase`, `Bento`, `Rows`, `Table`, `Figures`, `Steps`, `Statement`, `Index`, `Schedule`, `Offer`) and section gaps intentionally. Never repeat the stock `hero -> 3 icon cards -> testimonials -> CTA -> footer` skeleton.
 6. **Build hero-first, then complete the page.** Build navigation and hero first. Verify above-the-fold framing at `1280×800` and `390×844` (headline, one-line lede, primary action, and focal visual visible without scrolling) before writing below-fold sections. Use licensed photography (with footer credits), real product captures, or bespoke SVG, never placeholder washes or generic stock hotlinks.
-7. **Prove in code and a real browser.** Run the deterministic floor linter first:
+7. **Prove in code and a real browser.** Run both deterministic auditors first:
    ```bash
    python scripts/audit_site.py <target_dir_or_file> --strict
+   node scripts/browser_audit.mjs --dir <dist_or_dir> --screenshots .audit-shots --strict
    ```
-   Then serve over `127.0.0.1` and inspect real Chromium screenshots across mobile (`320–390px`), tablet (`768–1024px`), and desktop (`1280–1920px`), exercise keyboard Tab order, interactive/empty/error/loading states, and check console errors. Claim pass only after holding `audit_site.py --strict` exit code `0` and visual verification against [references/quality-bar.md](references/quality-bar.md).
+   Then inspect the captured Chromium screenshots (`390×844`, `768×1024`, `1280×800`, `1440×900`, `1920×1080`), exercise keyboard Tab order and interactive/empty/error/loading states, and verify zero console errors. Claim pass only after holding exit code `0` on both scripts and visual review against [references/quality-bar.md](references/quality-bar.md).
 
 ## Non-Negotiable Floor Rules
 
