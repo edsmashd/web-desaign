@@ -1,7 +1,7 @@
 ---
 name: web-desaign
 description: Design, build, audit, and refine production websites, dashboards, and design systems that avoid AI-slop defaults. Covers tokens, accessibility, motion, URL cloning, scroll landings, HTML slides, and editorial diagrams.
-license: MIT
+license: SEE LICENSE IN LICENSE
 metadata:
   author: edsmashd
   version: "1.2.0"
