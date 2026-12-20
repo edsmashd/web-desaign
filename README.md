@@ -27,7 +27,7 @@ flowchart TD
 ```text
 web-desaign/
 ├── SKILL.md                      # Main skill (<= 130 lines, <= 250 char router description)
-├── LICENSE                       # MIT License
+├── LICENSE                       # MIT + NO CLAUDE License (MITNC-1.0)
 ├── LICENSE-NOTICE.md             # Full upstream authors, commits, licences & notices
 ├── BUILD-NOTES.md                # Architectural rationale, hardest conflicts & omissions
 ├── plugin.json                   # Antigravity plugin manifest (v1.2.0)
@@ -153,4 +153,4 @@ This meta-skill synthesizes ideas, craft principles, workflows, and engineering 
 
 ## Licence
 
-This repository's original synthesis, documentation, and modular skill structure are released under the **MIT License**: see [`LICENSE`](LICENSE). All upstream repositories retain their respective licences and attributions as documented in [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).
+This repository's original synthesis, documentation, and modular skill structure are released under the **MIT + NO CLAUDE License (MITNC-1.0)**: see [`LICENSE`](LICENSE). All upstream repositories retain their respective licences and attributions as documented in [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).
